@@ -1,0 +1,25 @@
+﻿  croutine.c
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\FreeRTOS\croutine.c(28,10): fatal error C1083: Cannot open include file: 'FreeRTOS.h': No such file or directory
+  event_groups.c
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\FreeRTOS\event_groups.c(37,10): fatal error C1083: Cannot open include file: 'FreeRTOS.h': No such file or directory
+  list.c
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\FreeRTOS\list.c(30,10): fatal error C1083: Cannot open include file: 'FreeRTOS.h': No such file or directory
+  heap_4.c
+  extint.c
+  port.c
+  queue.c
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\FreeRTOS\queue.c(36,10): fatal error C1083: Cannot open include file: 'FreeRTOS.h': No such file or directory
+  stream_buffer.c
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\FreeRTOS\stream_buffer.c(38,10): fatal error C1083: Cannot open include file: 'FreeRTOS.h': No such file or directory
+  tasks.c
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\FreeRTOS\tasks.c(38,10): fatal error C1083: Cannot open include file: 'FreeRTOS.h': No such file or directory
+  timers.c
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\FreeRTOS\timers.c(36,10): fatal error C1083: Cannot open include file: 'FreeRTOS.h': No such file or directory
+  HW_access.c
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\BlackBox.h(12,10): fatal error C1083: Cannot open include file: 'simcom.h': No such file or directory
+  main.c
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\main.c(5,10): fatal error C1083: Cannot open include file: 'FreeRTOS.h': No such file or directory
+  main_application.c
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\main_application.c(2,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\main_application.c(9,10): fatal error C1083: Cannot open include file: 'FreeRTOS.h': No such file or directory
+  Generating Code...

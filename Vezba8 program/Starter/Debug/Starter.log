@@ -1,0 +1,7 @@
+﻿  main_application.c
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\main_application.c(2,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\main_application.c(379,24): warning C4244: 'function': conversion from 'uint16_t' to 'uint8_t', possible loss of data
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\main_application.c(393,24): warning C4244: 'function': conversion from 'uint16_t' to 'uint8_t', possible loss of data
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\main_application.c(408,24): warning C4244: 'function': conversion from 'uint16_t' to 'uint8_t', possible loss of data
+C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Starter\main_application.c(362,10): warning C4101: 'podaci': unreferenced local variable
+  Starter.vcxproj -> C:\Users\Stefan-SSD\Desktop\autoelektronika novo\osnova\Vezba8 program\Debug\Starter.exe
